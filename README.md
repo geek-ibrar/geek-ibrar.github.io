@@ -1,44 +1,59 @@
-# vCard - Personal portfolio
+<h1 align="center">👋 Hi, I'm Ibrar Ahmad</h1>
+<h3 align="center">Senior Mobile Engineer | React Native | iOS & Android</h3>
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+<p align="center">
+  <a href="mailto:geek.ibrar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-geek.ibrar@gmail.com-red?style=flat-square&logo=gmail" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/ibrar-ahmad-745830114">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <!-- <a href="https://play.google.com/store/apps/details?id=com.ifancyadat.com">
+    <img src="https://img.shields.io/badge/Google%20Play-Halal%20Hearts-green?style=flat-square&logo=google-play" alt="Google Play" />
+  </a> -->
+</p>
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+---
 
-## Demo
+## 🧑‍💻 About Me
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+Senior Mobile Engineer with **9+ years** of experience specializing in building robust, user‑centric applications for Android and cross‑platform ecosystems. I excel at translating complex business requirements into efficient technical solutions, leading the full development lifecycle from architecture and coding to testing and deployment.
 
-## Prerequisites
+**Expertise includes:**
+- ✅ React Native (Redux/MobX/TanStack Query, Reanimated)
+- ✅ Native Android (Java/Kotlin)
+- ✅ iOS (Swift)
+- ✅ RESTful API Integration
+- ✅ CI/CD Pipelines (GitHub Actions, GitLab CI, Fastlane)
+- ✅ Testing (Jest, Detox)
 
-Before you begin, ensure you have met the following requirements:
+---
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+## 💼 Professional Experience
 
-## Installing vCard
+| Role | Company | Location | Duration |
+| :--- | :--- | :--- | :--- |
+| **Sr. Mobile Application Developer** | Readyhubb | Dubai, UAE | 10/2024 – Present |
+| **React Native Developer** | ifancythat Ltd | United Kingdom | 10/2021 – 09/2024 |
+| **React Native Developer** | PMRU (World Bank Project) | Peshawar | 11/2020 – 09/2021 |
+| **React Native Developer** | UNDP | Peshawar | 04/2020 – 08/2020 |
+| **Mobile App Developer** | Veevo Tech | Peshawar | 06/2018 – 03/2020 |
+| **Android Developer** | Veevo Tech | Peshawar | 08/2016 – 05/2018 |
+| **Android Developer** | Horizon Technologies | Lahore | 02/2016 – 07/2016 |
 
-To install **vCard**, follow these steps:
+---
 
-Linux and macOS:
+## 🛠️ Technical Skills
 
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+```json
+{
+  "frontend_mobile": ["React Native", "JavaScript (ES5/ES6)", "TypeScript"],
+  "native": ["Android (Java/Kotlin)", "iOS (Swift)"],
+  "backend": ["Node.js", "Firebase"],
+  "state_management": ["Redux", "MobX", "TanStack Query"],
+  "animations": ["React Native Reanimated"],
+  "testing": ["Jest", "Detox"],
+  "ci_cd": ["GitHub Actions", "GitLab CI", "Fastlane"],
+  "api": ["REST APIs"],
+  "tools": ["Git", "Figma", "Jira", "Expo"]
+}
