@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibrar Ahmad - Senior Mobile App Engineer | React Native | Android & iOS Developer</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Ibrar Ahmad" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Ibrar Ahmad">Ibrar Ahmad</h1>
+
+          <p class="title">Senior Mobile App Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:geek.ibrar@gmail.com" class="contact-link">geek.ibrar@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+923139503535" class="contact-link">+92 313 950 3535</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Peshawar, KPK, Pakistan</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <div class="contact-btn-wrapper">
+          <a href="https://www.fiverr.com/s/2K3lyLr" class="contact-btn" target="_blank">Let's Chat</a>
+        </div>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/ibrar-ahmad-745830114/" class="social-link" target="_blank">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/geek-ibrar" class="social-link" target="_blank">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="mailto:geek.ibrar@gmail.com" class="social-link">
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <!-- <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Projects</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li> -->
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Senior Mobile Engineer with over 9 years of experience specializing in building robust, user‑centric applications for Android and cross‑platform ecosystems. Key strengths: translating complex business requirements into efficient technical solutions, leading full development lifecycle from architecture to deployment.
+          </p>
+
+          <p>
+            Expert in native Android development (Java/Kotlin), advanced React Native programming, state management (Redux/MobX/TanStack Query), animations (React Native Reanimated), RESTful API integration, CI/CD pipelines (GitHub Actions, GitLab CI, Fastlane), and testing (Jest, Detox). Proven track record delivering high-impact government and enterprise applications for clients including UNDP, World Bank, and various government departments across Pakistan.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What I Do</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">React Native Development</h4>
+
+                <p class="service-item-text">
+                  Building cross-platform mobile applications with React Native, TypeScript, Redux, MobX, TanStack Query, and React Native Reanimated for complex animations.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="native development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Native Android Development</h4>
+
+                <p class="service-item-text">
+                  Expert native Android development using Java and Kotlin, with deep understanding of Android SDK, Jetpack Compose, and Google Play Store deployment.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="iOS development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">iOS Development</h4>
+
+                <p class="service-item-text">
+                  iOS app development with Swift, SwiftUI, and App Store deployment. Experience with native iOS frameworks and cross-platform integration.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="AI integration icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI Integration in Mobile Apps</h4>
+
+                <p class="service-item-text">
+                  Integrating AI/ML capabilities into mobile applications using TensorFlow Lite, Core ML, Google ML Kit, OpenAI APIs, on-device inference, computer vision, NLP, and intelligent features like chatbots, recommendations, and predictive analytics.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="testing icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Testing & Quality Assurance</h4>
+
+                <p class="service-item-text">
+                  Comprehensive testing strategies using Jest for unit testing, Detox for E2E testing, ensuring high-quality, bug-free mobile applications.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="backend icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend Integration</h4>
+
+                <p class="service-item-text">
+                  RESTful API integration, Firebase (Auth, Firestore, Functions, Messaging), Node.js backend development, and real-time data synchronization.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - Key Achievements
+        -->
+
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Key Achievements</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <ion-icon name="medal-outline" style="font-size: 40px; color: #ffd700;"></ion-icon>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>9+ Years Experience</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Senior Mobile Engineer with over 9 years of professional experience in mobile application development across Android, iOS, and cross-platform ecosystems.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <ion-icon name="phone-portrait-outline" style="font-size: 40px; color: #4caf50;"></ion-icon>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>12+ Live Apps</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Successfully delivered and published 12+ live applications on Google Play Store and Apple App Store, serving government, enterprise, and startup clients.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <ion-icon name="business-outline" style="font-size: 40px; color: #2196f3;"></ion-icon>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>5 Government Projects</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Delivered high-impact government applications for UNDP, World Bank, and various Pakistani government departments including education, health, and examination sectors.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <ion-icon name="code-slash-outline" style="font-size: 40px; color: #9c27b0;"></ion-icon>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>14 Total Projects</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Completed 14 diverse projects ranging from education and HRM systems to healthcare and examination platforms, serving clients across government, UN agencies, enterprises, and startups.
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - Key Achievements Modal (kept for compatibility)
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <ion-icon name="medal-outline" style="font-size: 60px; color: #ffd700;"></ion-icon>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Key Achievements</h4>
+
+              <time datetime="2026-01-15">Updated: 2026</time>
+
+              <div data-modal-text>
+                <p>
+                  9+ years as Senior Mobile Engineer • 14 total projects • 12 live apps on Play Store & App Store • 5 government projects • Worked with UNDP, World Bank, and government departments • Expertise in React Native, Android (Java/Kotlin), iOS (Swift), CI/CD, Testing
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+
+        <!--
+          - Technologies & Tools
+        -->
+
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Technologies & Tools</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #61dafb;">React Native</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #3178c6;">TypeScript</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #7d6a0a;">Java/Kotlin</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #fa7343;">Swift</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #ffca28;">Redux / MobX</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #2088ff;">TanStack</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #e91e63;">Reanimated</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #ff6f00;">Firebase</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #339933;">Node.js</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #c21325;">Jest / Detox</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #2088ff;">GitHub Actions</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #fc6d26;">Fastlane</span>
+            </li>
+
+            <li class="clients-item">
+              <span style="font-weight: 600; color: #f05032;">Git / Jira</span>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="school-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">MS (MPhil) Computer Science</h4>
+
+              <span>University of Peshawar</span>
+
+              <p class="timeline-text">
+                CGPA: 3.7/4.0 — Advanced studies in computer science with focus on software engineering and mobile computing.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Bachelor of Science in Computer Science</h4>
+
+              <span>Iqra National University</span>
+
+              <p class="timeline-text">
+                CGPA: 3.3/4.0 — Strong foundation in computer science, algorithms, data structures, and software development.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Sr. Mobile Application Developer</h4>
+
+              <span>Readyhubb | Dubai, UAE | 10/2024 — Present</span>
+
+              <p class="timeline-text">
+                Lead development of high-quality React Native apps, design robust architecture, optimize performance, implement scalability best practices, collaborate cross-functionally, mentor juniors, conduct code reviews, ensure business alignment.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">React Native Developer</h4>
+
+              <span>ifancythat Ltd | United Kingdom | 10/2021 — 09/2024</span>
+
+              <p class="timeline-text">
+                Manage Android & iOS lifecycle (UI to API), publish on Play Store & App Store, post-production maintenance, add new features. Worked on Halal Hearts, Fancy That Wallet, and other cross-platform applications.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">React Native Developer (Android & iOS)</h4>
+
+              <span>PMRU (World Bank Project) | Peshawar | 11/2020 — 09/2021</span>
+
+              <p class="timeline-text">
+                Mobile app development, UI, API integration, store publishing, maintenance, feature additions for World Bank funded project.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">React Native Developer (Android & iOS)</h4>
+
+              <span>UNDP | Peshawar | 04/2020 — 08/2020</span>
+
+              <p class="timeline-text">
+                Develop cross-platform apps, manage full lifecycle from requirements to publishing for United Nations Development Programme.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Mobile App Developer (Android & iOS)</h4>
+
+              <span>Veevo Tech | Peshawar | 06/2018 — 03/2020</span>
+
+              <p class="timeline-text">
+                Develop new apps, manage existing ones, integrate REST APIs, QA testing, optimization. Built apps for education, HRM, and government sectors.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Android Developer</h4>
+
+              <span>Veevo Tech | Peshawar | 08/2016 — 05/2018</span>
+
+              <p class="timeline-text">
+                Develop new apps, manage existing ones, integrate REST APIs, QA testing, optimization. Native Android development with Java.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Android Developer</h4>
+
+              <span>Horizon Technologies | Lahore | 02/2016 — 07/2016</span>
+
+              <p class="timeline-text">
+                Develop custom Android apps (Java), collaborate on complex modules. Early career foundation in native Android development.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Technical Skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">React Native & TypeScript</h5>
+                <data value="95">95%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Native Android (Java/Kotlin)</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">iOS Development (Swift)</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">State Management (Redux/MobX/TanStack Query)</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Animations (React Native Reanimated)</h5>
+                <data value="85">85%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">CI/CD (GitHub Actions, GitLab CI, Fastlane)</h5>
+                <data value="85">85%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Testing (Jest, Detox)</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Firebase & Backend Integration</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Government</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Enterprise</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Consumer</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Government</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Enterprise</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Consumer</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="https://play.google.com/store/apps/details?id=com.readyhubb" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-readyhubb.png" alt="Readyhubb Marketplace" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Readyhubb</h3>
+
+                <p class="project-category">Marketplace • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="consumer">
+              <a href="https://play.google.com/store/apps/details?id=com.ifancyadat.com" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-halal-hearts.png" alt="Halal Hearts Matrimonial" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Halal Hearts</h3>
+
+                <p class="project-category">Matrimonial App • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="https://play.google.com/store/apps/details?id=kpitb.ekhtyar" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-ekhtyar.png" alt="EKHTYAR Government Portal" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">EKHTYAR</h3>
+
+                <p class="project-category">Government • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-visit-gb.png" alt="Visit GB Tourism" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Visit GB</h3>
+
+                <p class="project-category">Tourism • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="consumer">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-wallet.png" alt="Fancy That Wallet" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Fancy That Wallet</h3>
+
+                <p class="project-category">Crypto Wallet • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-fts.png" alt="Summary Automation" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Summary Automation</h3>
+
+                <p class="project-category">Government • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-marastyal.png" alt="Marastyal" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Marastyal</h3>
+
+                <p class="project-category">Government • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-corona.png" alt="Ehtyat Corona" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Ehtyat Corona</h3>
+
+                <p class="project-category">Healthcare • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <!-- <li class="project-item  active" data-filter-item data-category="enterprise">
+              <a href="#" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-9.png" alt="Hotel Booking" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Hotel Booking</h3>
+
+                <p class="project-category">Booking • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="government">
+              <a href="#" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="BISEP EMRT" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">BISEP EMRT</h3>
+
+                <p class="project-category">Examination • iOS & Android</p>
+
+              </a>
+            </li> -->
+
+            <li class="project-item  active" data-filter-item data-category="enterprise">
+              <a href="https://play.google.com/store/apps/details?id=com.empleadoapp" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-empleado.png" alt="Empleado HRM" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Empleado</h3>
+
+                <p class="project-category">HRM • iOS & Android</p>
+
+              </a>
+            </li>
+
+            <!-- <li class="project-item  active" data-filter-item data-category="enterprise">
+              <a href="#" target="_blank">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="Scholastic" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Scholastic</h3>
+
+                <p class="project-category">Education • iOS & Android</p>
+
+              </a>
+            </li> -->
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PROJECTS SUMMARY
+      -->
+
+      <article class="blog" data-page="projects">
+
+        <header>
+          <h2 class="h2 article-title">Projects Summary</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-1.jpg" alt="Government Projects" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Government</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2020-2024">2020 — 2024</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Government & Public Sector</h3>
+
+                  <p class="blog-text">
+                    EKHTYAR (Citizen Grievance Portal - launched by CM KP), Visit GB (Tourism - inaugurated by CM GB), Summary Automation (Official app for Ministers), Marastyal (Citizen issue reporting - live in all districts), Ehtyat Corona (Healthcare for KP), BISEP EMRT (Examination monitoring), BISE Hyderabad (Education), Digital Surveillance (Police), Hotel Booking (University).
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="Enterprise Projects" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Enterprise</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2018-2024">2018 — 2024</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Enterprise Solutions</h3>
+
+                  <p class="blog-text">
+                    Empleado (Complete HRM system - profiles, attendance, tasks, leave, payroll), Scholastic (School management - attendance, timing, results, homework), Readyhubb (Service marketplace with booking, payments, social), Fancy That Wallet (Crypto wallet with virtual/physical cards, FNCY token).
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="International Projects" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">International</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2021-2024">2021 — 2024</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">International & UN Agencies</h3>
+
+                  <p class="blog-text">
+                    UNDP projects in Peshawar, PMRU (World Bank funded project), ifancythat Ltd (UK-based company). Cross-border collaboration on consumer and fintech applications serving global user bases.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="Key Technologies" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Technologies</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2016-2026">2016 — Present</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Core Technology Stack</h3>
+
+                  <p class="blog-text">
+                    React Native, TypeScript, Java/Kotlin (Android), Swift (iOS), Redux, MobX, TanStack Query, React Native Reanimated, Firebase (Auth, Firestore, Functions, Messaging), Node.js, REST APIs, GitHub Actions, GitLab CI, Fastlane, Jest, Detox, Git, Jira, Figma, Expo.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-5.jpg" alt="Metrics" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Metrics</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2026-01-15">As of 2026</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Career Metrics</h3>
+
+                  <p class="blog-text">
+                    9+ years experience • 14 total projects • 12 live apps on Play Store & App Store • 5 government projects • Millions of users across provinces • Clients: Government, UN Agencies (UNDP, World Bank), Enterprises, Startups • Primary: React Native • Native: Android (Java/Kotlin), iOS (Swift).
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-6.jpg" alt="Current Role" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Current</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2024-10">Oct 2024 — Present</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Current Role: Readyhubb</h3>
+
+                  <p class="blog-text">
+                    Senior Mobile Application Developer (Remote, Dubai). Leading React Native development, architecture design, performance optimization, scalability best practices, cross-functional collaboration, junior mentoring, code reviews, and business alignment for a service marketplace connecting professionals with clients.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14237.87424465396!2d71.55900915!3d34.01508565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dff67b57e7d7ef%3A0x6f8e1b7e6e7f5b8b!2sRing%20Road%2C%20Peshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Get In Touch</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

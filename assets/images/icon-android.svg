@@ -1,0 +1,11 @@
+<svg width="40px" height="40px" viewBox="0 0 1.2 1.2" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="paint0_linear" x1="2.12767" y1="1" x2="30.7018" y2="17.5237" gradientUnits="userSpaceOnUse">
+<stop offset="0.259336" stop-color="#FFDB6E"/>
+<stop offset="1" stop-color="#FFBC5E"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="1.59976" y1="8.08974e-07" x2="31.8368" y2="17.6727" gradientUnits="userSpaceOnUse">
+<stop offset="0.259336" stop-color="#FFDB6E"/>
+<stop offset="1" stop-color="#FFBC5E"/>
+</linearGradient>
+  <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g id="Brand" transform="translate(-96)" fill-rule="nonzero"><g id="android_line" transform="translate(96)"><path d="M1.2 0v1.2H0V0zM0.63 1.163l-0.001 0 -0.004 0.002 -0.001 0 -0.001 0 -0.004 -0.002q-0.001 0 -0.001 0l0 0.001 -0.001 0.021 0 0.001 0.001 0.001 0.005 0.004 0.001 0 0.001 0 0.005 -0.004 0.001 -0.001 0 -0.001 -0.001 -0.021q0 -0.001 -0.001 -0.001m0.013 -0.006 -0.001 0 -0.009 0.005 -0.001 0.001 0 0.001 0.001 0.022 0 0.001 0 0 0.01 0.005q0.001 0 0.001 0l0 -0.001 -0.002 -0.031q0 -0.001 -0.001 -0.001m-0.036 0a0.001 0.001 0 0 0 -0.001 0l0 0.001 -0.002 0.031q0 0.001 0.001 0.001l0.001 0 0.01 -0.005 0.001 0 0 -0.001 0.001 -0.022 0 -0.001 -0.001 -0.001z" id="MingCute" fill-rule="nonzero"/>
+    <path d="M0.6 0.15c0.067 0 0.129 0.016 0.184 0.045l0.03 -0.03a0.05 0.05 0 1 1 0.071 0.071l-0.017 0.017A0.399 0.399 0 0 1 1 0.55v0.4a0.15 0.15 0 0 1 -0.15 0.15H0.35a0.15 0.15 0 0 1 -0.15 -0.15v-0.4a0.399 0.399 0 0 1 0.132 -0.297l-0.018 -0.017a0.05 0.05 0 0 1 0.071 -0.071l0.03 0.03A0.399 0.399 0 0 1 0.6 0.15m0.3 0.55H0.3v0.25a0.05 0.05 0 0 0 0.05 0.05h0.5a0.05 0.05 0 0 0 0.05 -0.05zm-0.3 -0.45a0.3 0.3 0 0 0 -0.3 0.289L0.3 0.55v0.05h0.6v-0.05a0.3 0.3 0 0 0 -0.3 -0.3M0.45 0.4a0.05 0.05 0 1 1 0 0.1 0.05 0.05 0 0 1 0 -0.1m0.3 0a0.05 0.05 0 1 1 0 0.1 0.05 0.05 0 0 1 0 -0.1" id="形状" fill="url(#paint0_linear)"/></g></g></g></svg>
